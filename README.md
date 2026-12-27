@@ -23,9 +23,9 @@
 
 Trong rất nhiều gia đình hiện đại, chiếc Tivi phòng khách hay máy tính bảng thường vô tình trở thành nguồn cơn của những cuộc "giằng co" mỗi tối: bố mẹ lo con mỏi mắt, xem quá giờ; còn trẻ nhỏ lại ấm ức, hụt hẫng khi màn hình đột ngột bị tắt phụt hay hiện lên một ổ khóa lạnh lùng.
 
-**Nấm Family** ra đời từ chính tình yêu và trăn trở thực tế của một người bố dành cho em bé ở nhà có tên gọi thân thương là **Nấm**. Thay vì tạo ra một công cụ "canh gác" hay cấm đoán cứng nhắc, **Nấm Family** mang đến hình ảnh người bạn nhỏ **🍄 Bé Nấm Sao** mũm mĩm, gần gũi và ấm áp ngay trên màn hình Tivi:
-- Khi đến lúc cần nghỉ ngơi, **Bé Nấm** dịu dàng nhắc con chớp mắt thư giãn.
-- Khi hết quỹ giờ giải trí, thay vì giận dỗi, con hào hứng cùng **Bé Nấm** lắng nghe giọng đọc song ngữ Việt – Anh, giải những câu đố vui đúng lứa tuổi để **tự mình giành lấy phút xem thưởng và tích Sao vàng đổi quà** cùng bố mẹ.
+**Nấm Family** ra đời từ chính tình yêu và trăn trở thực tế của một người bố dành cho em bé ở nhà có tên gọi thân thương là **Nấm**. Thay vì tạo ra một công cụ "canh gác" hay cấm đoán cứng nhắc, **Nấm Family** mở ra một thế giới khám phá đầy cảm hứng với bộ đôi hình ảnh đại diện ấm áp:
+- 🚀 **Bé Nấm Nhà Thám Hiểm Sao (`Nấm Kids`):** Người bạn nhỏ mặc bộ đồ phi hành gia xinh xắn đồng hành cùng con trên Tivi & Máy tính bảng — nhắc con nghỉ mắt đúng lúc và rủ con giải những câu đố vui song ngữ Việt – Anh để **bay đi hái Sao vàng đổi quà**.
+- 🏠 **Ngôi Nhà Nấm Tổ Ấm (`Nấm Parent`):** Trạm kết nối yêu thương luôn sáng đèn trên điện thoại Bố Mẹ — nơi bố mẹ dõi theo, gửi lời nhắn khích lệ lên màn hình Tivi và đón con quay về nhịp sinh hoạt lành mạnh mỗi ngày.
 
 > *"Không còn tiếng khóc đòi điều khiển Tivi — chỉ còn niềm vui tự giác đúng giờ và những ngôi sao lấp lánh mỗi ngày."*
 
